@@ -1,0 +1,4 @@
+# Ignore everything except the os_report_6710503721 folder
+/*
+!/.gitignore
+!/os_report_6710503721/
